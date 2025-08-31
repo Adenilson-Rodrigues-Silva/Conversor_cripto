@@ -1,0 +1,21 @@
+<resources>
+    <!-- Fundo -->
+    <color name="backgroundBlack">#000000</color>
+
+    <!-- Neon principal -->
+    <color name="neonGreen">#39FF14</color>
+    <color name="neonGreenLight">#6EFF40</color>
+    <color name="neonGreenDark">#00CC00</color>
+
+    <!-- Neon secundário (opcional) -->
+    <color name="neonPink">#FF00FF</color>
+    <color name="neonBlue">#00FFFF</color>
+
+    <!-- Texto -->
+    <color name="textNeon">#39FF14</color>
+
+
+</resources>
+
+
+

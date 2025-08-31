@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundBlack"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Crypto Converter"
+        android:textColor="@color/neonGreen"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- EditText quantidade -->
+    <EditText
+        android:id="@+id/etAmount"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_below="@id/tvTitle"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/neonGreen"
+        android:hint="Digite a quantidade"
+        android:inputType="numberDecimal"
+        android:textColor="@color/neonGreen"
+        android:textColorHint="@color/neonGreenLight" />
+
+    <!-- Layout horizontal para Spinners + Swap -->
+    <LinearLayout
+        android:id="@+id/llSpinners"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etAmount"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Spinner origem -->
+        <Spinner
+            android:id="@+id/spinnerFrom"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/neonGreen" />
+
+        <!-- Botão swap -->
+        <Button
+            android:id="@+id/btnSwap"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="8dp"
+
+            android:background="@drawable/btn_rounded_neon"
+            android:drawableTop="@drawable/ic_swap"
+            android:drawablePadding="4dp"
+            android:drawableTint="@color/neonGreen"
+            android:elevation="10dp"
+            android:fontFamily="sans-serif-condensed"
+            android:textColor="@color/backgroundBlack"
+            android:textSize="24sp" />
+
+        <!-- Spinner destino -->
+        <Spinner
+            android:id="@+id/spinnerTo"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/neonGreen" />
+    </LinearLayout>
+
+    <!-- Botão Converter -->
+    <Button
+        android:id="@+id/btnConvert"
+        android:layout_width="180dp"
+        android:layout_height="60dp"
+        android:layout_below="@id/llSpinners"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/btn_rounded_neon"
+        android:elevation="15dp"
+        android:fontFamily="sans-serif-condensed"
+        android:gravity="center"
+        android:text="Converter"
+        android:textAllCaps="true"
+        android:textColor="@color/backgroundBlack"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnConvert"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:fontFamily="monospace"
+        android:text="Resultado: 0"
+        android:textColor="@color/neonGreen"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Feed horizontal (marquee) -->
+    <TextView
+        android:id="@+id/tvFeed"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="30dp"
+        android:ellipsize="marquee"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:fontFamily="monospace"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:text="BTC: 51.000 USD  |  ETH: 3.800 USD  |  ADA: 2.1 USD  | DOGE: 0.25 USD"
+        android:textColor="@color/neonGreenLight"
+        android:textSize="16sp" />
+
+    <!-- Rodapé marca -->
+    <TextView
+        android:id="@+id/tvBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="sans-serif-condensed"
+        android:gravity="center"
+        android:paddingBottom="8dp"
+        android:text="Desenvolvido por Adenilson Silva!"
+        android:textColor="@color/neonGreenLight"
+        android:textSize="12sp" />
+</RelativeLayout>
